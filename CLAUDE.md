@@ -45,7 +45,7 @@ API로 못 가져오는 곳(네이버 쇼핑, 쿠팡)은 결과 위에 "직접 �
 
 ## 현재 상태
 
-- 브랜치 `feat/fastapi-rewrite`, PR: https://github.com/ljw8421/lowest-price-finder/pull/1 (아직 머지 안 함)
+- PR #1(`feat/fastapi-rewrite`)은 2026-11-19 `main`에 머지됨(048cc78). 지금 작업 브랜치는 `main`, 열린 PR 없음.
 - 11번가 소스 구현 + 테스트 완료. **실제 키로 호출은 아직 못 해 봄.**
 - 11번가 가이드의 예제와 필드 표가 태그 이름이 다르다 (`ProductImage`/`ImageUrl`, `DetailPageUrl`/`ProductDetailUrl`).
   지금은 둘 다 읽는다. 실제 응답을 받으면 어느 쪽인지 확인해서 정리할 것.
@@ -65,8 +65,7 @@ API로 못 가져오는 곳(네이버 쇼핑, 쿠팡)은 결과 위에 "직접 �
    발급하게 되면 `.env`의 `ELEVENST_API_KEY`, `ELEVENST_KEY_ISSUED` 입력.
 2. `python -m app --check`로 실제 호출 → 위 "현재 상태"의 필드 이름·가격 필드 확인 후 `parse_elevenst` 정리, 테스트 갱신.
 3. 실제 검색 결과로 액세서리 필터(중앙값 35% 기준)가 적절한지 확인.
-4. PR #1 설명 갱신 후 머지 여부를 사용자와 결정.
-5. (보류) 다나와 수집, 쿠팡 파트너스 승인.
+4. (보류) 다나와 수집, 쿠팡 파트너스 승인.
 
 ## 작업 규칙
 
